@@ -1,10 +1,4 @@
 {
   "framework": "nextjs",
-  "buildCommand": "next build",
-  "devCommand": "next dev",
-  "installCommand": "npm install",
-  "regions": ["iad1"],
-  "env": {
-    "IDEA_AI_API_KEY": "@idea_ai_api_key"
-  }
+  "regions": ["iad1"]
 }
