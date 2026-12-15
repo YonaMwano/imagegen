@@ -83,7 +83,7 @@ export default function Home() {
     <div className="container">
       <header>
         <h1>Idea AI Image Studio</h1>
-        <p>Text-to-Image &amp; Image-to-Image powered by flux-3.1-image-fast</p>
+        <p>Text-to-Image &amp; Image-to-Image powered by gpt_image_2_5_flare</p>
       </header>
 
       <div className="card">
@@ -178,7 +178,7 @@ export default function Home() {
           Idea AI / Creative Fabrica GenAI API
         </a>
         {" · "}
-        Model: flux-3.1-image-fast
+        Model: gpt_image_2_5_flare
       </div>
     </div>
   );

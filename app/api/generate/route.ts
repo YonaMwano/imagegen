@@ -1,7 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 
 const API_BASE = "https://api.idea.ai/genai/v1";
-const MODEL = "flux-3.1-image-fast";
+const MODEL = "gpt_image_2_5_flare";
 
 export const maxDuration = 60; // allow longer for polling on Vercel
 
